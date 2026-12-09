@@ -18,7 +18,7 @@ Web de DSM (sans cloud, sans QuickConnect) :
 > py-synologydsm-api, et testée seulement contre un faux NAS. Merci de
 > signaler ce qui fonctionne ou non sur le forum de Gladys.
 
-Intégration non officielle, sans lien avec Synology.
+Synology et son logo sont des marques de Synology Inc. Cette intégration est non officielle, sans lien avec Synology Inc. ni approuvée par elle.
 
 ## Avant de commencer : un compte dédié
 

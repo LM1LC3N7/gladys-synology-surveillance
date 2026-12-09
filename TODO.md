@@ -199,3 +199,4 @@ up to date at the end of every milestone.
   password). The NAS address says that http sends the password in clear.
 - `gladys_version >=5.1.0` (scene triggers). Single container, 256 MB is
   plenty (no image decoding).
+- Official logo (rule of Louis 2026-12-05): forbidden. https://www.synology.com/en-global/company/legal/terms_conditions section 5: marks and logos may not be used without prior written permission of Synology. Owner read there: Synology Inc. Mention only.

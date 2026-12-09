@@ -4,8 +4,10 @@
 **Synology Surveillance Station**, locally through the Web API of DSM: each
 camera becomes a Gladys camera (snapshots, enabled state, motion sensor), the
 Home Mode becomes a switch, and motion events and Home Mode changes are scene
-triggers. **Unofficial integration, not affiliated with Synology. Never tested
+triggers. **Unofficial integration. Never tested
 on a real NAS yet.**
+
+Synology and its logo are trademarks of Synology Inc. This integration is unofficial, is not affiliated with Synology Inc. and is not endorsed or sponsored by it.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 

@@ -17,7 +17,7 @@ Web API of DSM (no cloud, no QuickConnect):
 > against a fake NAS only. Please report what works and what does not on the
 > Gladys forum.
 
-Unofficial integration, not affiliated with Synology.
+Synology and its logo are trademarks of Synology Inc. This integration is unofficial, is not affiliated with Synology Inc. and is not endorsed or sponsored by it.
 
 ## Before you start: a dedicated account
 

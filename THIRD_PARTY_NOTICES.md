@@ -42,3 +42,7 @@ The structure of the app, the camera images, the handler wiring and the
 trust-on-first-use of a self-signed certificate follow integrations of the
 same author, under the Apache License 2.0 of this repository. The test
 certificates of `test/fixtures/tls/` come from gladys-frigate.
+
+## Trademarks
+
+Synology and its logo are trademarks of Synology Inc. This integration is unofficial, is not affiliated with Synology Inc. and is not endorsed or sponsored by it.
